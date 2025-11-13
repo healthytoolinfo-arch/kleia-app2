@@ -1,5 +1,6 @@
 
-import { GoogleGenAI, GenerateContentResponse, Type, Plan, Meal, ConfigData } from '@google/genai';
+import { GoogleGenAI, GenerateContentResponse, Type } from '@google/genai';
+import type { Plan, Meal, ConfigData } from '../types';
 
 // This code runs on the server, so process.env is secure.
 const API_KEY = process.env.GEMINI_API_KEY;
